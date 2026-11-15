@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "distributed-insurance"
+version = "0.2.0"
+description = "Python port of the Illinois Risk Lab distributed-insurance smart contract, with NFIP claims in DuckDB"
+requires-python = ">=3.9"
+dependencies = ["duckdb>=1.0", "numpy", "pandas", "requests"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+nfip-insurance = "distributed_insurance.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["distributed_insurance*"]
