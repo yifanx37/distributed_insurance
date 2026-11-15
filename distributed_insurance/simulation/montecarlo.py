@@ -32,8 +32,8 @@ import pandas as pd
 
 from ..db.distributions import Segment, get_segment, severity_with_ids
 from ..db.store import _insert, save_term
-from ..insurance_platform import InsurancePlatform
-from ..ledger import StablecoinLedger
+from ..application.insurance_platform import InsurancePlatform
+from ..core.ledger import StablecoinLedger
 
 
 @dataclass

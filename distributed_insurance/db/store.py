@@ -10,7 +10,7 @@ from typing import Dict, List, Optional
 import duckdb
 import pandas as pd
 
-from ..insurance_platform import InsurancePlatform
+from ..application.insurance_platform import InsurancePlatform
 
 
 def _json_default(o):

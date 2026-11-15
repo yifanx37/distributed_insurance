@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from decimal import Decimal
 from typing import Dict, List, Protocol
 
-from .money import CENT, round_down
+from ..core.money import CENT, round_down
 
 
 @dataclass(frozen=True)

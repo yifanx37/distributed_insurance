@@ -15,8 +15,8 @@ Run:  python -m distributed_insurance example
 
 from __future__ import annotations
 
-from ..insurance_platform import InsurancePlatform
-from ..ledger import StablecoinLedger
+from ..application.insurance_platform import InsurancePlatform
+from ..core.ledger import StablecoinLedger
 
 
 def run(a_files_claim: bool = True, verbose: bool = True):

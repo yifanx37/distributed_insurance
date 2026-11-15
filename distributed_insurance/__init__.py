@@ -1,15 +1,15 @@
 """Distributed insurance platform: a Python port of the Illinois Risk Lab
 smart-contract design (Spring 2022)."""
 
-from .errors import (
+from .core.errors import (
     InsufficientFunds,
     PermissionDenied,
     PhaseError,
     PlatformError,
     ValidationError,
 )
-from .ledger import StablecoinLedger
-from .insurance_platform import (
+from .core.ledger import StablecoinLedger
+from .application.insurance_platform import (
     Claim,
     ClaimStatus,
     InsurancePlatform,
@@ -17,9 +17,9 @@ from .insurance_platform import (
     SettlementReport,
     hash_username,
 )
-from .risk_token import RiskToken
-from .settlement import ProRataRiskSettlement, SettlementModel, SettlementPlan
-from .trading import Trade, TradeStatus
+from .contracts.risk_token import RiskToken
+from .contracts.settlement import ProRataRiskSettlement, SettlementModel, SettlementPlan
+from .contracts.trading import Trade, TradeStatus
 
 __all__ = [
     "Claim", "ClaimStatus", "InsufficientFunds", "InsurancePlatform", "PermissionDenied",

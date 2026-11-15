@@ -109,7 +109,9 @@ For each segment:
 
 ```
 distributed_insurance/
-  insurance_platform.py, settlement.py, risk_token.py, trading.py, ledger.py   the platform
+  application/            platform lifecycle and orchestration
+  contracts/              risk tokens, trading, and settlement models
+  core/                   shared errors, money, and ledger primitives
   db/database.py        schema, claims loading, segment views
   db/distributions.py   segment lookups and claim samples
   db/store.py           saves platform terms to DuckDB
